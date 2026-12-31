@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kanisha | A Little Year-End Note</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:'Trebuchet MS',sans-serif;
+background:#100e20;
+color:white;
+overflow-x:hidden;
+}
+
+.bg{
+position:fixed;inset:0;z-index:-1;
+background:
+radial-gradient(circle at 20% 20%,#653a8c 0,transparent 35%),
+radial-gradient(circle at 80% 80%,#b33c75 0,transparent 35%),
+#100e20;
+}
+
+.particle{
+position:fixed;
+color:#ffc6e5;
+opacity:.4;
+animation:float 9s infinite ease-in-out;
+pointer-events:none;
+z-index:-1;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0) rotate(0)}
+50%{transform:translateY(-70px) rotate(180deg)}
+}
+
+section{
+min-height:100vh;
+padding:85px 22px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.container{max-width:750px;width:100%}
+
+.tag{
+color:#ffb5db;
+letter-spacing:4px;
+font-size:12px;
+text-transform:uppercase;
+}
+
+h1{
+font-size:clamp(42px,9vw,85px);
+margin:25px 0;
+background:linear-gradient(90deg,#ffb6db,#ffe5a8,#cbaaff);
+background-clip:text;
+-webkit-background-clip:text;
+color:transparent;
+}
+
+h2{font-size:clamp(28px,6vw,43px);margin-bottom:25px}
+
+p{
+font-size:17px;
+line-height:1.9;
+color:#e1d8ec;
+margin:15px auto;
+}
+
+button{
+border:0;
+padding:15px 30px;
+border-radius:40px;
+background:linear-gradient(100deg,#ff85c0,#bd8aff);
+color:#24112c;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+margin-top:25px;
+transition:.3s;
+}
+
+button:hover{transform:scale(1.07)}
+
+.card{
+background:#ffffff0c;
+border:1px solid #ffffff20;
+padding:35px 25px;
+border-radius:25px;
+backdrop-filter:blur(12px);
+margin:20px 0;
+}
+
+.emoji{font-size:45px;margin-bottom:18px}
+
+.small{font-size:13px;color:#b8a8c8}
+
+.hidden{display:none}
+
+.reveal{
+animation:appear 1s ease forwards;
+}
+
+@keyframes appear{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+footer{padding:35px;text-align:center;color:#a99ab9}
+</style>
+</head>
+
+<body>
+<div class="bg"></div>
+
+<script>
+for(let i=0;i<25;i++){
+let s=document.createElement('div');
+s.className='particle';
+s.textContent=['✦','✧','♡','✿'][i%4];
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.animationDelay=Math.random()*8+'s';
+s.style.fontSize=(12+Math.random()*20)+'px';
+document.body.appendChild(s);
+}
+</script>
+
+<section>
+<div class="container">
+<div class="tag">31 December 2026 · A special note</div>
+<h1>Hey, Kanisha!</h1>
+<p>Before this year officially becomes history, there's something I wanted to say.</p>
+<p>Don't worry. It's not a lecture. 😂</p>
+<button onclick="document.getElementById('intro').scrollIntoView({behavior:'smooth'})">
+Okay, let's see →
+</button>
+</div>
+</section>
+
+<section id="intro">
+<div class="container">
+<div class="emoji">🎀</div>
+<div class="tag">The 2026 report</div>
+<h2>What a year, huh?</h2>
+<div class="card">
+<p>Another year of random conversations, unexpected moments and funny incidents </p>
+<p>Honestly, you've contributed your fair share of entertainment this year. 😂</p>
+<p>And well, that's something worth appreciating.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="tag">A few observations</div>
+<h2>Things you should know...</h2>
+
+<div class="card">
+<div class="emoji">😂</div>
+<h2>Unlimited Drama</h2>
+<p>Your ability to turn even the smallest thing into a whole episode deserves recognition.</p>
+</div>
+
+<div class="card">
+<div class="emoji">✨</div>
+<h2>Your Own Personality</h2>
+<p>Keep being your unique self. Not everyone has to fit into the same template.</p>
+</div>
+
+<div class="card">
+<div class="emoji">🌻</div>
+<h2>Good Moments</h2>
+<p>Thanks for being part of some of the lighter, happier moments of 2026.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="tag">A small appreciation</div>
+<h2>Jokes apart...</h2>
+<div class="card">
+<p>Thank you for the conversations, the laughs and all those little moments that made this year a bit more interesting.</p>
+<p>I hope you keep growing, discovering new things, achieving your goals and finding plenty of reasons to smile.</p>
+<p>And yes, maybe reduce the drama by 2% next year. Just a suggestion. 😭</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="tag">One last surprise</div>
+<div class="emoji">🎁</div>
+<h2>Before you leave...</h2>
+<p>There's one final message waiting for you.</p>
+<button onclick="document.getElementById('surprise').classList.remove('hidden');this.style.display='none'">
+Open your surprise ✨
+</button>
+
+<div id="surprise" class="card hidden reveal">
+<h2>Happy New Year 2027! in advance  🥳</h2>
+<p>May this year bring you good opportunities, exciting experiences, success in whatever you pursue and lots of happiness.</p>
+<p>Stay curious, stay confident and keep being you.</p>
+<h2>See you in 2027! 💜</h2>
+</div>
+</div>
+</section>
+
+<footer>
+Made with a little creativity · December 2026
+</footer>
+
+</body>
+</html>
